@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Console</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/asset/css/dsb-style.css">
+</head>
+<body>
+    <div class="wrapper flex">
+        <nav class="w-[16vw] h-[100vh] bg-gray-900 text-white flex flex-col justify-between sticky top-0">
+                <div class="flex flex-col">
+                    <a href="/pages/admin/marketplace.html" class="icon flex items-center cursor-pointer">
+                        <div class="bg-purple-500 m-4 rounded-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" 
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-graduation-cap preview-icon w-9 h-9 p-1 bg-pruple-600">
+                                <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/>
+                                <path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
+                            </svg>
+                        </div>
+                        <div class="name">
+                            <h1 class="text-xl">EduSphere</h1>
+                            <p>Admin Console</p>
+                        </div>
+                    </a>
+            
+                    <div class="flex flex-col gap-y-3 my-3 items-center">
+                        <a href="/pages/admin/console.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-layout-dashboard preview-icon">
+                                <rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/>
+                            </svg>
+                            <h1>Overview</h1>
+                        </a>
+                        <button class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-messages-square preview-icon">
+                                <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                                <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/>
+                            </svg>
+                            <h1>Course Queue</h1>
+                        </button>
+                        <button class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-users preview-icon">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/>
+                            </svg>
+                            <h1>Instructors</h1>
+                        </button>
+                        <button class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-credit-card-check preview-icon">
+                                <path d="M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4"/>
+                                <path d="M2 10h20"/><path d="M6 14h2"/><path d="m16 17 2 2 4-4"/>
+                            </svg>
+                            <h1>Payouts</h1>
+                        </button>
+                        
+                        <hr class="border-1 w-[90%] border-gray-300">
+            
+                        <a href="/pages/admin/marketplace.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                            
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-store preview-icon">
+                                <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/>
+                                <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/>
+                                <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/>
+                            </svg>
+                            <h1 class="text-gray-500 text-sm">Marketplace</h1>
+                        </a>
+                        <a href="/pages/admin/inst-studio.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" 
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                                stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
+                                class="lucide lucide-square-play preview-icon">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/>
+                            </svg>
+                            <h1 class="text-gray-500 text-sm">Instructor Studio</h1>
+                        </a>
+                    </div>
+                </div>
+        
+                <div class="flex flex-col">
+                    <hr class="border-1 w-[90%] m-auto border-gray-300">
+                    <div class="icon flex items-center">
+                        <div class="m-4 w-10 h-10">
+                            <img src="/src/pf.png" alt="" class="w-full h-full rounded-[50%]">
+                        </div>
+                        <div class="name">
+                            <h1 class="text-md text-purple-500">Admin - Godmode</h1>
+                            <p>Admin Console</p>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <main class="">
+                
+            </main>
+
+        </div>
+        
+</body>
+</html>
