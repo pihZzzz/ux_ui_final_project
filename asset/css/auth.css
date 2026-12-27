@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #eaf3f3;
+    color: #211a32;
+    font: 17px/1.4 Calibri, "Segoe UI", sans-serif;
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    padding: 4vw;
+}
+main {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    width: min(100%, 980px);
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 58px #25304718;
+}
+aside {
+    padding: 32px;
+    background: linear-gradient(#150c28b0, transparent 60%), url("../../src/hero-img.png") 39% center / cover;
+}
+.brand { display: flex; align-items: center; gap: 10px; color: white; font-size: 26px; font-weight: bold; }
+svg { background: #913bea; width: 42px; padding: 5px; border-radius: 10px; }
+section { padding: clamp(28px, 5vw, 64px); min-width: 0; }
+h1 { margin: 0; font-size: clamp(30px, 4vw, 38px); line-height: 1.1; }
+p { margin: 8px 0 28px; color: #60596b; }
+a, summary { color: #7022be; font-weight: 600; }
+form { display: grid; gap: 16px; }
+label, legend { font-weight: 600; }
+input { accent-color: #7522c8; }
+input:not([type=radio],[type=checkbox]), button {
+    display: block;
+    font: inherit;
+    font-weight: 400;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cac6d4;
+    border-radius: 9px;
+    margin-top: 6px;
+}
+fieldset { display: flex; gap: 12px; border: none; margin: 0; padding: 0; min-width: 0; }
+fieldset label { flex: 1; padding: 10px 4px; text-align: center; border: 1px solid #cac6d4; border-radius: 9px; margin-top: 6px; cursor: pointer; }
+fieldset label:has(:checked) { background: #f6efff; border-color: #8027db; color: #6920af; }
+.show { font-size: 16px; font-weight: 400; cursor: pointer; }
+button[type=submit] { background: #7925cc; color: white; font-weight: bold; border: none; cursor: pointer; }
+button:hover { background: #61209f; }
+:focus-visible { outline: 3px solid #b892f6; outline-offset: 2px; }
+[role=alert] { color: #ac1936; }
+[role=alert]:empty { display: none; }
+details, small { display: block; margin-top: 20px; color: #625a70; font-size: 15px; }
+summary { cursor: pointer; }
+@media (max-width: 740px) {
+    main { grid-template-columns: 100%; max-width: 500px; }
+    aside { padding: 20px 26px; }
+    section { padding: 28px 6%; }
+}

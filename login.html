@@ -1,2 +1,38 @@
-<!-- already have an account -->
- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Log in | EduSphere</title>
+    <link rel="stylesheet" href="asset/css/auth.css">
+    <script defer src="asset/js/auth.js"></script>
+    <script defer src="asset/js/login.js"></script>
+</head>
+<body>
+    <main>
+        <aside>
+            <div class="brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M2 10 12 5 22 10 12 15Z M6 12v5q6 5 12 0v-5 M22 10v7"/>
+                </svg>
+                EduSphere
+            </div>
+        </aside>
+        <section>
+            <h1>Welcome back</h1>
+            <p>New to EduSphere? <a href="register.html">Create an account</a></p>
+            <form method="post">
+                <label>Email address
+                    <input type="email" name="email" autocomplete="username" placeholder="you@example.com" required>
+                </label>
+                <label>Password
+                    <input type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required>
+                </label>
+                <label class="show"><input type="checkbox" id="show"> Show password</label>
+                <div role="alert"></div>
+                <button type="submit">Log in</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
