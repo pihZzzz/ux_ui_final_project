@@ -13,7 +13,6 @@ document.querySelectorAll(".close-modal").forEach(function (button) {
     });
 });
 
-// pass the form to the studio page, which opens the course builder
 courseForm.addEventListener("submit", function (event) {
     event.preventDefault();
     sessionStorage.setItem("new-course", JSON.stringify({

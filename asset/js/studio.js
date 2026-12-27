@@ -9,21 +9,17 @@ const courseList = document.querySelector(".card-block");
 const builderTitle = document.getElementById("builder-title");
 const statusBadge = document.getElementById("status");
 
-// keep a copy of a draft card to make new ones
 const draftCard = courseList.lastElementChild.cloneNode(true);
 
-// curriculum of each course, stored by its card
 const curriculums = new Map();
 let currentCard = null;
 
-// category, price and sandbox from the create form
 const courseInfo = new Map();
 
 function copyTemplate(id) {
     return document.getElementById(id).content.firstElementChild.cloneNode(true);
 }
 
-// renumber sections and lessons after adding or deleting
 function updateNumbers() {
     let lesson = 1;
     sections.querySelectorAll(".section-card").forEach(function (section, i) {
@@ -68,7 +64,6 @@ function showPublishButton(status) {
     statusBadge.textContent = status;
 }
 
-// save what is in the builder back to the course
 function saveCourse() {
     if (!currentCard) return;
     const title = builderTitle.value.trim();
@@ -119,11 +114,10 @@ courseForm.addEventListener("submit", function (event) {
 });
 
 document.getElementById("courses-link").addEventListener("click", function (event) {
-    event.preventDefault(); // don't reload, or new courses are lost
+    event.preventDefault();
     showDashboard();
 });
 
-// Edit / Manage Curriculum buttons
 courseList.addEventListener("click", function (event) {
     const button = event.target.closest("button");
     if (button) openBuilder(button.closest(".card"));
@@ -131,7 +125,6 @@ courseList.addEventListener("click", function (event) {
 
 document.getElementById("add-section").addEventListener("click", addSection);
 
-// one listener for all buttons inside sections, including new ones
 sections.addEventListener("click", function (event) {
     const button = event.target.closest("button");
     if (!button) return;
@@ -172,7 +165,6 @@ document.getElementById("pricing-form").addEventListener("submit", function (eve
 });
 
 document.getElementById("preview").addEventListener("click", function () {
-    // the original courses have no form input, so they use these defaults
     const info = courseInfo.get(currentCard) || { category: "Development", price: 49.99, sandbox: false };
     const rating = currentCard.querySelector(".text-amber-700 h1");
 
@@ -195,10 +187,9 @@ document.getElementById("preview").addEventListener("click", function () {
     };
 
     localStorage.setItem("preview-course", JSON.stringify(course));
-    window.open("preview.html", "_blank"); // new tab keeps your builder changes
+    window.open("preview.html", "_blank"); 
 });
 
-// a course sent from the Create New Course button on the performance page
 const newCourse = JSON.parse(sessionStorage.getItem("new-course"));
 if (newCourse) {
     sessionStorage.removeItem("new-course");

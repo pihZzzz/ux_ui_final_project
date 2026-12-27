@@ -1,12 +1,380 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sandbox</title>
-    <link rel="stylesheet" href="../asset/css/tailwind.css">
+    <title>My Learning</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../asset/css/stu-dsb-style.css">
+    <script src="../asset/js/mylearning.js" defer></script>
 </head>
+
 <body>
-    
+
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol id="done" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="m8 12 3 3 5-6"/>
+        </symbol>
+
+        <symbol id="playing" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="m10 8 6 4-6 4z"/>
+        </symbol>
+
+        <symbol id="empty" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+        </symbol>
+
+        <symbol id="down" viewBox="0 0 24 24">
+            <path d="m6 9 6 6 6-6"/>
+        </symbol>
+
+        <symbol id="play" viewBox="0 0 24 24">
+            <path d="m7 4 13 8-13 8z"/>
+        </symbol>
+
+        <symbol id="pause" viewBox="0 0 24 24">
+            <path d="M8 5v14M16 5v14"/>
+        </symbol>
+    </svg>
+
+    <header>
+        <div class="head-left">
+            <a class="back" href="mylearning.html">
+                <svg width="18" height="18" viewBox="0 0 24 24">
+                    <path d="M19 12H5m7-7-7 7 7 7"/>
+                </svg>
+                Back to My Learning
+            </a>
+
+            <h1>Complete TypeScript &amp; Next.js 16 Bootcamp</h1>
+        </div>
+
+        <div class="head-right">
+            <div class="progress-text">
+                <span class="ring"></span>
+                68% Complete
+            </div>
+
+            <span class="live">Live Study Room: 6 Learners Online</span>
+        </div>
+    </header>
+
+    <main>
+        <div>
+            <div class="video">
+                <button class="big-play" aria-label="Play or pause">
+                    <svg width="22" height="22">
+                        <use href="#play"/>
+                    </svg>
+                </button>
+
+                <div class="controls">
+                    <div class="bar" id="bar">
+                        <div id="barFill"></div>
+                    </div>
+
+                    <div class="row">
+                        <div class="group">
+                            <button class="icon-btn" id="smallPlay" aria-label="Play or pause">
+                                <svg width="18" height="18">
+                                    <use href="#play"/>
+                                </svg>
+                            </button>
+
+                            <span class="time" id="time">11:48 / 24:30</span>
+                        </div>
+
+                        <div class="group">
+                            <select id="speed" aria-label="Speed">
+                                <option value="1">1x</option>
+                                <option value="1.25" selected>1.25x</option>
+                                <option value="1.5">1.5x</option>
+                                <option value="2">2x</option>
+                            </select>
+
+                            <button class="icon-btn on" id="cc" aria-label="Captions">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                    <path d="M10 10a2 2 0 1 0 0 4M17 10a2 2 0 1 0 0 4"/>
+                                </svg>
+                            </button>
+
+                            <button class="icon-btn" id="complete" aria-label="Mark complete">
+                                <svg width="22" height="22">
+                                    <use href="#done"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="syllabus">
+                <div class="syllabus-head">
+                    <h2>Course Syllabus</h2>
+                    <span class="muted">4 of 7 lessons completed</span>
+                </div>
+
+                <div class="section">
+                    <button class="section-head" aria-expanded="false">
+                        <svg class="chevron" width="18" height="18">
+                            <use href="#down"/>
+                        </svg>
+                        Section 1: Modern TypeScript Foundations
+                        <span class="muted">6 lectures · 1h 45m</span>
+                    </button>
+
+                    <ul class="lessons">
+                        <li>
+                            <svg width="20" height="20">
+                                <use href="#done"/>
+                            </svg>
+                            1. Generics, Narrowing &amp; Discriminated Unions
+                            <span class="len">18:20</span>
+                        </li>
+
+                        <li>
+                            <svg width="20" height="20">
+                                <use href="#done"/>
+                            </svg>
+                            2. Sandbox Lab: Type-Safe API Response Builder
+                            <span class="tag">Sandbox</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <button class="section-head" aria-expanded="false">
+                        <svg class="chevron" width="18" height="18">
+                            <use href="#down"/>
+                        </svg>
+                        Section 3: Server Actions &amp; Mutations
+                        <span class="muted">3 / 4 · 58m</span>
+                    </button>
+
+                    <ul class="lessons">
+                        <li>
+                            <svg width="20" height="20">
+                                <use href="#done"/>
+                            </svg>
+                            16. Form Validation with Zod Schemas
+                            <span class="len">14:10</span>
+                        </li>
+
+                        <li>
+                            <svg width="20" height="20">
+                                <use href="#done"/>
+                            </svg>
+                            17. Revalidating Cache Paths Safely
+                            <span class="len">11:20</span>
+                        </li>
+
+                        <li class="todo">
+                            <svg width="20" height="20">
+                                <use href="#empty"/>
+                            </svg>
+                            18. Server Actions &amp; Optimistic UI
+                            <span class="tag">Sandbox</span>
+                        </li>
+
+                        <li class="todo">
+                            <svg width="20" height="20">
+                                <use href="#empty"/>
+                            </svg>
+                            19. Handling Concurrent Mutation Errors
+                            <span class="len">16:05</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <button class="section-head" aria-expanded="false">
+                        <svg class="chevron" width="18" height="18">
+                            <use href="#down"/>
+                        </svg>
+                        Section 4: Edge Caching &amp; Streaming
+                        <span class="muted">0 / 5 · 1h 12m</span>
+                    </button>
+
+                    <ul class="lessons">
+                        <li class="todo">
+                            <svg width="20" height="20">
+                                <use href="#empty"/>
+                            </svg>
+                            20. Suspense Boundaries in Practice
+                            <span class="len">18:40</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <aside>
+            <div class="panel">
+                <div class="sandbox-head">
+                    <h2>
+                        <svg width="22" height="22" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="16" rx="2"/>
+                            <path d="m7 9 3 3-3 3M13 15h4"/>
+                        </svg>
+                        Hands-On Practice Sandbox
+                    </h2>
+
+                    <span class="step">Step 2 of 3</span>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" data-view="workspace">
+                        My Workspace
+                    </button>
+
+                    <button class="tab" data-view="peers">
+                        Peer Room (6 Active)
+                    </button>
+                </div>
+
+                <div class="view" id="workspace">
+                    <div class="file-bar">
+                        <span class="name">
+                            <span class="purple">&lt; &gt;</span>
+                            app/actions/enroll.ts
+                        </span>
+
+                        <b class="purple">TypeScript 5.8</b>
+                    </div>
+
+                    <div class="editor">
+                        <div class="numbers" id="numbers"></div>
+
+                        <textarea
+                            class="code"
+                            id="code"
+                            spellcheck="false"
+                            wrap="off"
+                            aria-label="Code editor"
+                        >'use server';
+import { revalidatePath } from 'next/cache';
+import { z } from 'zod';
+
+
+
+const EnrollSchema = z.object({ courseId: z.string().min(1) });
+
+
+
+export async function enrollCourse(formData: FormData) {
+  const parsed = EnrollSchema.safeParse({
+    courseId: formData.get('id'),
+  });
+  if (!parsed.success) return { ok: false };
+  revalidatePath('/my-learning');
+  return { ok: true };
+}</textarea>
+                    </div>
+
+                    <div class="status-bar" id="statusBar">
+                        <span id="status">
+                            ✓ 2/3 assertions ready · Waiting for solution check
+                        </span>
+
+                        <button class="reset" id="reset">Reset</button>
+                    </div>
+                </div>
+
+                <div class="view peers" id="peers" hidden>
+                    <p class="muted" style="font-size:14px">
+                        Peers currently solving Step 2 in this live study room:
+                    </p>
+
+                    <div class="card peer" style="margin-top:14px">
+                        <span class="avatar teal">SL</span>
+
+                        <div>
+                            <b>Sophia Lin</b>
+                            <div class="muted">Passed Step 2 · 1m ago</div>
+                        </div>
+
+                        <span class="badge verified">Verified</span>
+                    </div>
+
+                    <div class="card peer">
+                        <span class="avatar violet">OF</span>
+
+                        <div>
+                            <b>Omar Farooq</b>
+                            <div class="muted">Editing enroll.ts · Live</div>
+                        </div>
+
+                        <span class="badge">Working</span>
+                    </div>
+
+                    <h3>Mentor Hints Received</h3>
+
+                    <div class="card">
+                        <div class="hint-meta">
+                            <b>Dr. Elena Rostova</b>
+                            <span>Lesson 18 · Step 2</span>
+                        </div>
+
+                        <p>
+                            Check line 9: your form input name is 'courseId',
+                            so use formData.get('courseId') instead of 'id'.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="office" id="office" hidden>
+                    <div class="office-head">
+                        Ask a mentor in Live Office Hours
+
+                        <button class="icon-btn" id="close" aria-label="Close">
+                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                <path d="M18 6 6 18M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <textarea id="question" aria-label="Your question">My Zod schema keeps returning false even when I pass a valid course ID from the form.</textarea>
+
+                    <div class="actions">
+                        <button class="btn small" id="cancel">Cancel</button>
+                        <button class="btn small primary" id="send">
+                            Send to Office Hours
+                        </button>
+                    </div>
+                </div>
+
+                <div class="panel-foot">
+                    <div class="class-row">
+                        <div class="stack">
+                            <span class="avatar teal">SL</span>
+                            <span class="avatar violet">OF</span>
+                            <span class="avatar peach">MK</span>
+
+                            <b>+3</b>
+                            <span class="muted">6 classmates on this step</span>
+                        </div>
+
+                        <span class="mentor">Mentor Online</span>
+                    </div>
+
+                    <div class="buttons">
+                        <button class="btn" id="hint">
+                            Request Mentor Hint
+                        </button>
+
+                        <button class="btn primary" id="check">
+                            Check Solution
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
 </body>
 </html>

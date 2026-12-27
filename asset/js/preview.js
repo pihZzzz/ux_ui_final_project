@@ -29,7 +29,6 @@ function showCourse() {
     setText("author", course.author);
     setText("price", "$" + course.price.toFixed(2));
 
-    // only show a discount when the price is lower than the old price
     if (course.price < 129.99) {
         setText("discount", Math.round((1 - course.price / 129.99) * 100) + "% off");
     } else {
@@ -45,7 +44,6 @@ function showCourse() {
     setText("lab-count", count(labs, "interactive live sandbox lab"));
     setText("summary", count(course.sections.length, "section") + " · " + count(videos, "lecture") + " · " + count(labs, "lab"));
 
-    // what you'll learn comes from the lesson titles
     const topics = allItems.length ? allItems.map(function (item) { return item.title; }) : names;
     topics.slice(0, 4).forEach(function (topic) {
         const li = document.createElement("li");

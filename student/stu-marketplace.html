@@ -10,11 +10,14 @@
             background-color: rgba(95, 158, 160, 0.135);
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
         }
-
         .input-box {
             background-color: rgba(95, 158, 160, 0.094);
         }
-
+        @media (min-width: 1024px) {
+            .input-box {
+                width: 50%;
+            }
+        }
         .hero p {
             padding: 10px 0;
         }
@@ -37,7 +40,7 @@
             </div>
         </a>
 
-        <div class="input-box order-last w-full lg:order-none lg:flex-1 min-w-0 flex items-center gap-2 border-1 rounded-3xl pl-4 focus-within:border-2 bg">
+        <div class="input-box order-last w-full lg:order-none min-w-0 flex items-center gap-2 border-1 rounded-3xl pl-4 focus-within:border-2">
             <svg xmlns="http://www.w3.org/2000/svg" 
                 width="24" height="24" viewBox="0 0 24 24" fill="none" 
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -47,7 +50,6 @@
         </div>
 
         <div class="flex flex-wrap gap-3 lg:gap-10 items-center max-sm:contents">
-            <button class="max-sm:order-1 max-sm:basis-full max-sm:text-left hover:text-purple-700">Teach on Platform</button>
     
             <button class="w-8 h-8 rounded-sm hover:bg-gray-200">
                 <svg xmlns="http://www.w3.org/2000/svg" 
@@ -90,7 +92,7 @@
     <div class="my-learning px-4 sm:px-8">
         <div class="flex flex-wrap gap-2 justify-between">
             <h1 class="text-xl">My Learning</h1>
-            <span class="text-purple-700 hover:underline hover:cursor-pointer">View all active courses</span>
+            <a href="/student/myLearning.html" class="text-purple-700 hover:underline hover:cursor-pointer">View all active courses</a>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 my-3 gap-3">
             <div class="border-1 p-3 bg-white border-gray-300 rounded-sm hover:scale-[1.01] hover:shadow-md">

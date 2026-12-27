@@ -1,12 +1,310 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Learning</title>
-    <link rel="stylesheet" href="../asset/css/tailwind.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandbox</title>
+<link rel="stylesheet" href="../asset/css/sandbox.css">
+
+
 </head>
+
 <body>
-    <h1 class="p-4 text-xl sm:p-8 sm:text-2xl">My Learning</h1>
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"style="display:none">
+    <symbol id="cap"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2"stroke-linejoin="round">
+        <path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/>
+    </symbol>
+
+    <symbol id="right"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2">
+        <path d="M9 5l7 7-7 7"/>
+    </symbol>
+</svg>
+
+<header>
+    <div class="container topbar">
+        
+        <a href="stu-marketplace.html" class="logo">
+            <span class="logo-icon">
+                <svg width="22" height="22" color="#fff">
+                    <use href="#cap"/>
+                </svg>
+            </span>
+
+            <span class="logo-text">EduSphere</span>
+        </a>
+
+        <form class="search" id="searchForm">
+
+            <svg width="18"height="18"viewBox="0 0 24 24"fill="none"stroke="#4b4f56"stroke-width="2.4">
+                <circle cx="10" cy="10" r="7"/>
+                <path d="M15 15l6 6"/>
+            </svg>
+
+            <input type="search"id="search"placeholder="Search for anything"aria-label="Search courses">
+
+        </form>
+
+        <div class="right">
+
+            <a href="#cart" class="icon-link" aria-label="Cart, 2 items">
+
+                <svg width="22"height="22"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2">
+                    <path d="M2 3h3l3 12h11l2-8H6"/>
+                    <circle cx="9" cy="20" r="1.5"/>
+                    <circle cx="18" cy="20" r="1.5"/>
+                </svg>
+
+                <span class="badge">2</span>
+
+            </a>
+
+            <a href="#notifications" class="icon-link" aria-label="Notifications">
+
+                <svg width="22"height="22"viewBox="0 0 24 24"fill="none"stroke="currentColor"stroke-width="2">
+                    <path d="M6 17v-7a6 6 0 0112 0v7M3 17h18M10 21h4"/>
+                </svg>
+
+                <span class="dot"></span>
+
+            </a>
+
+            <div class="dropdown">
+
+                <a href="#"class="avatar"data-menu="profileMenu"aria-label="Profile"aria-expanded="false">
+                    <svg width="18"height="18"viewBox="0 0 24 24"fill="none"stroke="#fff"stroke-width="2">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M4 21c0-8 16-8 16 0z"/>
+                    </svg>
+                </a>
+
+                <div class="menu profile-menu" id="profileMenu">
+
+                    <div class="profile-head">
+
+                        <a href="#profile" class="name">
+                            Guest Learner
+                        </a>
+
+                        <a href="#signin" class="hint">
+                            Sign in to sync progress to cloud
+                        </a>
+
+                    </div>
+
+                    <div class="workspace">
+
+                        <p>Switch Workspace</p>
+
+                        <a href="mylearning.html">
+
+                            <svg width="20"height="20"viewBox="0 0 24 24"fill="none"stroke="#555"stroke-width="2">
+                                <path d="M2 5h8l2 2 2-2h8v14h-8l-2 2-2-2H2zM12 7v13"/>
+                            </svg>
+                            My Learning
+                        </a>
+
+                        <a href="../instructor/studio.html">
+
+                            <svg width="20"height="20"viewBox="0 0 24 24"fill="none"stroke="#555"stroke-width="2">
+                                <path d="M7 3h14v14H7zM3 7v14h14M12 7l5 3-5 3z"/>
+                            </svg>
+                            Instructor Studio
+                        </a>
+
+                        <a href="../admin/console.html">
+
+                            <svg width="20"height="20"viewBox="0 0 24 24"fill="none"stroke="#555"stroke-width="2">
+                                <path d="M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5z"/>
+                                <circle cx="12" cy="11" r="2.5"/>
+                            </svg>
+                            Admin Console
+                        </a>
+
+                    </div>
+
+                    <a href="#signin" class="google">
+                        Sign in with Google
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="container">
+
+        <h1>My Learning</h1>
+
+        <nav class="tabs">
+
+            <a href="#all" class="active" data-filter="all">
+                All Courses
+            </a>
+
+            <a href="#progress" data-filter="progress">
+                In Progress
+            </a>
+
+            <a href="#completed" data-filter="completed">
+                Completed
+            </a>
+
+            <a href="#live" data-filter="live">
+                Live Sandbox Rooms
+            </a>
+
+        </nav>
+
+    </div>
+
+</section>
+
+<main class="container">
+
+    <div class="grid">
+
+        <article class="card" data-tags="progress live">
+
+            <div class="thumb">
+                <svg width="24" height="24" color="#fff">
+                    <use href="#cap"/>
+                </svg>
+            </div>
+
+            <div class="body">
+
+                <h3>Full-Stack TypeScript &amp; React Architecture</h3>
+
+                <p class="author">Jonas Schmedtmann</p>
+
+                <div class="bottom">
+
+                    <div class="bar">
+                        <span style="width:68%"></span>
+                    </div>
+
+                    <div class="meta">
+                        <span>68% Complete</span>
+                        <span class="live">6 peers live</span>
+                    </div>
+
+                    <a href="sandbox.html?course=typescript" class="button">
+                        Continue in Sandbox
+                    </a>
+
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-tags="progress live">
+
+            <div class="thumb">
+                <svg width="24" height="24" color="#fff">
+                    <use href="#cap"/>
+                </svg>
+            </div>
+
+            <div class="body">
+
+                <h3>Design Systems &amp; Token Engineering</h3>
+
+                <p class="author">Clara Chen</p>
+
+                <div class="bottom">
+
+                    <div class="bar">
+                        <span style="width:42%"></span>
+                    </div>
+
+                    <div class="meta">
+                        <span>42% Complete</span>
+                        <span class="live">2 peers live</span>
+                    </div>
+
+                    <a href="sandbox.html?course=design" class="button">
+                        Continue in Sandbox
+                    </a>
+
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-tags="progress live">
+
+            <div class="thumb">
+                <svg width="24" height="24" color="#fff">
+                    <use href="#cap"/>
+                </svg>
+            </div>
+
+            <div class="body">
+
+                <h3>Applied Machine Learning with Python</h3>
+
+                <p class="author">Dr. Elena Rostova</p>
+
+                <div class="bottom">
+
+                    <div class="bar">
+                        <span style="width:91%"></span>
+                    </div>
+
+                    <div class="meta">
+                        <span>91% Complete</span>
+                        <span class="live">4 peers live</span>
+                    </div>
+
+                    <a href="sandbox.html?course=python" class="button">
+                        Continue in Sandbox
+                    </a>
+
+                </div>
+            </div>
+        </article>
+
+        <article class="card done" data-tags="completed">
+
+            <div class="thumb">
+                <svg width="24" height="24" color="#fff">
+                    <use href="#cap"/>
+                </svg>
+            </div>
+
+            <div class="body">
+
+                <h3>Product Strategy &amp; Growth Analytics</h3>
+
+                <p class="author">David Park</p>
+
+                <div class="bottom">
+
+                    <div class="bar">
+                        <span style="width:100%"></span>
+                    </div>
+
+                    <div class="meta">
+                        <span class="percent">100% Complete</span>
+                        <span class="cert">Certificate ready</span>
+                    </div>
+
+                    <a href="sandbox.html?course=product" class="button">
+                        Continue in Sandbox
+                    </a>
+
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</main>
+
+<script src="/asset/js/sandbox.js"></script>
+
 </body>
 </html>

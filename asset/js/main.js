@@ -37,3 +37,11 @@ tabs.forEach((tab) => {
 });
 
 document.querySelector('.tab-btn[data-category="development"]').click();
+
+const continueButtons = document.querySelectorAll(".my-learning button");
+
+continueButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        window.location.href = "myLearning.html";
+    });
+});
