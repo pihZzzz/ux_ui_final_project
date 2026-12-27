@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Preview</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/asset/css/dsb-style.css">
+    <style>
+        html { font-size: 14px; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <nav class="sticky top-0 z-10 flex items-center gap-6 bg-white border-b border-gray-300 px-8 py-3">
+        <a href="studio.html" class="flex items-center gap-3 text-xl">
+            <span class="bg-purple-500 text-white p-2 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>EduSphere
+        </a>
+        <input type="search" placeholder="Search for anything" class="flex-1 bg-gray-100 border border-gray-300 rounded-full px-5 py-2">
+        <a href="studio.html" class="hover:text-purple-600">Teach on Platform</a>
+        <div class="relative">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide rounded-sm hover:bg-gray-200"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5"/></svg>
+            <span id="cart-count" class="absolute -top-2 -right-2 bg-purple-500 text-white text-xs rounded-full px-1.5">2</span>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide rounded-sm hover:bg-gray-200"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
+        <img src="/src/pf.png" alt="" class="w-10 h-10 rounded-full">
+    </nav>
+
+    <section class="flex flex-col items-start gap-4 bg-gray-900 text-white px-8 py-8">
+        <p class="text-sm"><span id="category" class="text-purple-300"></span> &gt; <span id="crumb"></span></p>
+        <h1 id="title" class="text-2xl font-bold"></h1>
+        <p id="description" class="max-w-3xl"></p>
+        <p class="text-sm"><span id="rating" class="text-orange-200 font-bold"></span> <span class="text-orange-200 text-xl">★★★★★</span> <span id="rating-count"></span> &nbsp; Created by <span id="author" class="text-purple-300 underline"></span></p>
+        <p id="badge" class="flex gap-2 items-center bg-teal-100 text-teal-800 rounded-full px-5 py-2 text-sm"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2"/></svg> Includes Live Sandbox & Peer Room</p>
+    </section>
+
+    <main class="flex gap-12 items-start p-8">
+        <div class="flex-1 flex flex-col gap-8">
+            <div class="bg-white border border-gray-300 rounded-sm p-8">
+                <h2 class="text-lg font-bold mb-4">What you'll learn</h2>
+                <ul id="learn" class="grid grid-cols-2 gap-4"></ul>
+            </div>
+            <div class="flex justify-between items-center">
+                <h2 class="text-lg font-bold">Course Curriculum</h2>
+                <p id="summary" class="text-sm text-gray-500"></p>
+            </div>
+            <div id="curriculum" class="border border-gray-300 rounded-sm bg-white"></div>
+        </div>
+
+        <aside class="w-[30%] bg-white border border-gray-300 rounded-sm shadow-md">
+            <div class="h-44 flex flex-col gap-3 justify-center items-center bg-linear-to-br from-gray-900 to-purple-900 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg><span>Preview this course</span>
+            </div>
+            <div class="flex flex-col gap-4 p-8">
+                <p class="flex gap-3 items-center"><span id="price" class="text-2xl font-bold"></span><s id="old-price" class="text-gray-500">$129.99</s><span id="discount" class="bg-teal-200 text-xs px-2 rounded-sm"></span></p>
+                <button type="button" id="add-cart" class="bg-purple-500 text-white rounded-sm py-2 hover:bg-purple-600 cursor-pointer">Add to Cart</button>
+                <button type="button" class="border border-gray-900 rounded-sm py-2 hover:bg-gray-100">Buy Now</button>
+                <hr class="border-gray-300">
+                <h3 class="font-bold">This course includes:</h3>
+                <ul class="flex flex-col gap-3 text-sm">
+                    <li  class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg><span id="video-count"></span></li>
+                    <li id="lab-row" class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2"/></svg><span id="lab-count"></span></li>
+                    <li id="peer-row" class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3a4 4 0 0 1 0 8"/><path d="M21 21v-2a4 4 0 0 0-3-3.8"/></svg><span id="peer">Peer study room & mentor hints</span></li>
+                    <li  class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg><span id="certificate">Certificate of completion</span></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <template id="section-template">
+        <details class="border-b border-gray-300">
+            <summary class="flex gap-3 bg-gray-100 p-5 cursor-pointer">
+                <span class="name font-bold flex-1"></span><span class="count text-sm text-gray-500"></span>
+            </summary>
+            <ul></ul>
+        </details>
+    </template>
+    <template id="video-template"><li class="flex gap-3 p-5 border-t border-gray-300"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg><span></span></li></template>
+    <template id="lab-template"><li class="flex gap-3 p-5 border-t border-gray-300"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide text-teal-700"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2"/></svg><span></span></li></template>
+
+    <script src="/asset/js/preview.js"></script>
+</body>
+</html>
