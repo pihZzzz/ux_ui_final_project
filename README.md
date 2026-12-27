@@ -6,7 +6,7 @@
 
 - **Live Prototype:** https://edutech-1.ai.studio/
 - **Group Name:** Remaster
-- **Deliverables:** `EduSphere_Presentation.pptx` (10 slides, 16:9), `EduSphere_Presentation.pdf` (10 slides, 16:9)
+- **Deliverables:** `EduSphere_Presentation.pdf` (10 slides, 16:9)
 
 <hr>
 
@@ -66,7 +66,7 @@ EduSphere was designed to address five practical challenges in online education:
 - Instructor dashboard displaying published and draft courses, enrollment counts, ratings, and revenue.
 - **Create New Course Draft** modal with category, pricing, and sandbox lab toggle.
 - **Curriculum Builder** for organizing sections, adding video lectures or sandbox exercises, and viewing upload/processing status (`HD Ready`, `Processing 74%`, `Upload Video`).
-- Pricing tier configuration, promotional discount toggle, Live Office Hours queue (`Communication`), and `70%` creator payout tracking.
+- Pricing tier configuration, promotional discount toggle, Live Office Hours queue (`Communication`), and creator payout tracking.
 
 ### 4. Administrator Console
 - **Overview** dashboard with KPI cards, a 6-month revenue vs. payouts comparison chart, pending review table, and recent activity feed.
@@ -153,15 +153,6 @@ edtech-platform/
 | **Ly Rathana** | Responsible for Login direction / routing logic (directing login input to Admin, Instructor, or Student workspace) |
 
 <hr>
-
-## Presentation Deliverables
-
-All final presentation files are saved in `/home/antigravity/edusphere_output/`:
-
-- **`EduSphere_Presentation.pptx`** — Editable 10-slide 16:9 PowerPoint presentation with embedded live screenshots, vector ecosystem & workflow diagrams, and speaker notes.
-- **`EduSphere_Presentation.pdf`** — Print- and share-ready PDF export of the 10-slide presentation.
-- **`screenshots/`** — High-resolution (1440×900) captures from `https://edutech-1.ai.studio/` used in the slides.
-
----
+ 
 
 *Built and documented by Group **Remaster** — EduSphere Project.*
