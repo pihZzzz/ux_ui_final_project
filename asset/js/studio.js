@@ -197,3 +197,14 @@ document.getElementById("preview").addEventListener("click", function () {
     localStorage.setItem("preview-course", JSON.stringify(course));
     window.open("preview.html", "_blank"); // new tab keeps your builder changes
 });
+
+// a course sent from the Create New Course button on the performance page
+const newCourse = JSON.parse(sessionStorage.getItem("new-course"));
+if (newCourse) {
+    sessionStorage.removeItem("new-course");
+    document.getElementById("title").value = newCourse.title;
+    document.getElementById("category").value = newCourse.category;
+    document.getElementById("price").value = newCourse.price;
+    document.getElementById("sandbox").checked = newCourse.sandbox;
+    courseForm.requestSubmit();
+}

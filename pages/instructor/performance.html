@@ -115,7 +115,7 @@
                     <h1 class="text-2xl">Course Performance</h1>
                     <p class="text-gray-400">Review enrollments, average learner ratings, and sandbox completion trends.</p>
                 </div>
-                <button class="h-12 flex gap-2 items-center bg-purple-500 px-8 rounded-sm text-white hover:bg-purple-600">
+                <button id="open-modal" class="h-12 cursor-pointer flex gap-2 items-center bg-purple-500 px-8 rounded-sm text-white hover:bg-purple-600">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                         width="20" height="20" viewBox="0 0 24 24" fill="none" 
                         stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -174,5 +174,38 @@
             </div>
         </main>
     </div>
+    <div id="modal" class="fixed inset-0 bg-black/40 flex justify-center items-center z-10" hidden>
+        <form id="course-form" class="flex flex-col gap-4 bg-white rounded-sm p-8 w-[35rem]">
+            <div class="flex justify-between items-center">
+                <h1 class="text-xl">Create New Course Draft</h1>
+                <button type="button" class="close-modal text-2xl cursor-pointer" aria-label="Close">&times;</button>
+            </div>
+            <label class="flex flex-col gap-2">Course Title
+                <input id="title" type="text" placeholder="e.g., Distributed Systems with Go" class="border-1 border-gray-300 bg-gray-100 rounded-sm p-3" required>
+            </label>
+            <div class="flex gap-4">
+                <label class="flex flex-col gap-2 flex-1">Category
+                    <select id="category" class="border-1 border-gray-300 bg-gray-100 rounded-sm p-3">
+                        <option>Development</option>
+                        <option>Business</option>
+                        <option>Design</option>
+                        <option>Marketing</option>
+                    </select>
+                </label>
+                <label class="flex flex-col gap-2 flex-1">Price (USD)
+                    <input id="price" type="number" value="49.99" min="0" step="0.01" class="border-1 border-gray-300 bg-gray-100 rounded-sm p-3" required>
+                </label>
+            </div>
+            <label class="flex gap-2 items-center">
+                <input id="sandbox" type="checkbox" checked> Include interactive live sandbox labs
+            </label>
+            <div class="flex justify-end gap-3">
+                <button type="button" class="close-modal border-1 border-gray-300 rounded-sm px-5 py-2 hover:bg-gray-100">Cancel</button>
+                <button type="submit" class="bg-purple-500 text-white rounded-sm px-5 py-2 hover:bg-purple-600">Create & Open Builder</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="/asset/js/performance.js"></script>
 </body>
 </html>
