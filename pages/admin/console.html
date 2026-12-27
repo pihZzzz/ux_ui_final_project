@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Console</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="/asset/css/dsb-style.css">
+    <link rel="stylesheet" href="../../asset/css/tailwind.css">
+    <link rel="stylesheet" href="../../asset/css/dsb-style.css">
 </head>
 <body>
-    <div class="wrapper flex">
-        <nav class="w-[16vw] h-[100vh] bg-gray-900 text-white flex flex-col justify-between sticky top-0">
+    <div class="wrapper flex flex-col lg:flex-row">
+        <nav id="dashboard-nav" class="flex w-full lg:w-60 xl:w-[max(16vw,15rem)] shrink-0 lg:h-dvh lg:sticky lg:top-0 overflow-y-auto bg-gray-900 text-white flex-col justify-between">
                 <div class="flex flex-col">
-                    <a href="/pages/admin/marketplace.html" class="icon flex items-center cursor-pointer">
+                    <a href="../../pages/admin/marketplace.html" class="icon flex items-center cursor-pointer">
                         <div class="bg-purple-500 m-4 rounded-sm">
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" 
@@ -27,8 +27,8 @@
                         </div>
                     </a>
             
-                    <div class="flex flex-col gap-y-3 my-3 items-center">
-                        <a href="/pages/admin/console.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-y-1 lg:gap-y-3 my-3 justify-items-center [&>hr]:col-span-full">
+                        <a href="../../pages/admin/console.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                                 stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -37,7 +37,7 @@
                             </svg>
                             <h1>Overview</h1>
                         </a>
-                        <a href="/pages/admin/course-queue.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                        <a href="../../pages/admin/course-queue.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -47,7 +47,7 @@
                             </svg>
                             <h1>Course Queue</h1>
                         </a>
-                        <a href="/pages/admin/instructor.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                        <a href="../../pages/admin/instructor.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                                 stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -57,7 +57,7 @@
                             </svg>
                             <h1>Instructors</h1>
                         </a>
-                        <a href="/pages/admin/payout.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                        <a href="../../pages/admin/payout.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -70,7 +70,7 @@
                         
                         <hr class="border-1 w-[90%] border-gray-300">
             
-                        <a href="/pages/admin/marketplace.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
+                        <a href="../../pages/admin/marketplace.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-500 hover:bg-gray-800 rounded-sm">
                             
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
@@ -89,7 +89,7 @@
                     <hr class="border-1 w-[90%] m-auto border-gray-300">
                     <div class="icon flex items-center">
                         <div class="m-4 w-10 h-10">
-                            <img src="/src/pf.png" alt="" class="w-full h-full rounded-[50%]">
+                            <img src="../../src/pf.png" alt="" class="w-full h-full rounded-[50%]">
                         </div>
                         <div class="name">
                             <h1 class="text-md text-purple-500">Admin - Godmode</h1>

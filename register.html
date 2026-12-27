@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="asset/css/tailwind.css">
     <title>Register | EduSphere</title>
     <link rel="stylesheet" href="asset/css/auth.css">
     <script defer src="asset/js/auth.js"></script>
     <script defer src="asset/js/register.js"></script>
 </head>
 <body>
-    <main>
+    <main class="max-w-[500px] md:max-w-[980px] grid-cols-1 md:grid-cols-[45%_55%]">
         <aside>
             <div class="brand">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -22,7 +23,7 @@
             <h1>Create your account</h1>
             <p>Already have an account? <a href="login.html">Log in</a></p>
             <form method="post">
-                <fieldset>
+                <fieldset class="max-[360px]:flex-col">
                     <legend>Account type</legend>
                     <label><input type="radio" name="role" value="student" checked> Student</label>
                     <label><input type="radio" name="role" value="instructor"> Instructor</label>

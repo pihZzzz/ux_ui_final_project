@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Instructor Studio</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="/asset/css/dsb-style.css">
+    <link rel="stylesheet" href="../../asset/css/tailwind.css">
+    <link rel="stylesheet" href="../../asset/css/dsb-style.css">
 </head>
 <body>
-    <div class="wrapper flex">
-        <nav class="w-[16vw] shrink-0 h-[100vh] bg-white flex flex-col justify-between sticky top-0">
+    <div class="wrapper flex flex-col lg:flex-row">
+        <button type="button" aria-expanded="false" aria-controls="dashboard-nav" class="lg:hidden bg-white border-b border-gray-200 p-4 text-left font-semibold text-purple-700" onclick="this.setAttribute('aria-expanded', !document.getElementById('dashboard-nav').classList.toggle('hidden'))">☰ &nbsp; EduSphere menu</button>
+        <nav id="dashboard-nav" class="hidden lg:flex w-full lg:w-60 xl:w-[max(16vw,15rem)] shrink-0 lg:h-dvh lg:sticky lg:top-0 overflow-y-auto bg-white flex-col justify-between">
             <div class="flex flex-col">
-                <a href="/pages/instructor/marketplace.html" class="icon flex items-center cursor-pointer">
+                <a href="../../pages/instructor/marketplace.html" class="icon flex items-center cursor-pointer">
                     <div class="bg-purple-500 m-4 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" 
@@ -27,8 +28,8 @@
                     </div>
                 </a>
         
-                <div class="flex flex-col gap-y-3 my-3 items-center">
-                    <a id="courses-link" href="/pages/instructor/studio.html" class="flex w-[80%] gap-3 items-center p-2 bg-purple-300 bg-gray-100 rounded-sm">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-y-1 lg:gap-y-3 my-3 justify-items-center [&>hr]:col-span-full">
+                    <a id="courses-link" href="../../pages/instructor/studio.html" class="flex w-[92%] gap-3 items-center p-2 bg-purple-300 bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -38,7 +39,7 @@
                         </svg>
                         <h1>Courses</h1>
                     </a>
-                    <a href="/pages/instructor/communication.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                    <a href="../../pages/instructor/communication.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -48,7 +49,7 @@
                         </svg>
                         <h1>Comunication</h1>
                     </a>
-                    <a href="/pages/instructor/performance.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                    <a href="../../pages/instructor/performance.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" 
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -59,7 +60,7 @@
                         </svg>
                         <h1>Performance</h1>
                     </a>
-                    <a href="/pages/admin/payout.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                    <a href="../../pages/admin/payout.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -72,7 +73,17 @@
                     
                     <hr class="border-1 w-[90%] border-gray-300">
         
-                    <a href="/pages/instructor/marketplace.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                    <a href="../../pages/admin/console.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-shield-lock preview-icon">
+                            <path d="M20 9.807V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 3.88 2.107 6.254 5 7.796"/>
+                            <path d="M19 17v-2a2 2 0 0 0-4 0v2"/><rect x="13" y="17" width="8" height="5" rx="1"/>
+                        </svg>
+                        <h1 class="text-gray-500 text-sm">Admin Console</h1>
+                    </a>
+                    <a href="../../pages/instructor/marketplace.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
@@ -91,7 +102,7 @@
                 <hr class="border-1 w-[90%] m-auto border-gray-300">
                 <div class="icon flex items-center">
                     <div class="m-4 w-10 h-10">
-                        <img src="/src/pf.png" alt="" class="w-full h-full rounded-[50%]">
+                        <img src="../../src/pf.png" alt="" class="w-full h-full rounded-[50%]">
                     </div>
                     <div class="name">
                         <h1 class="text-md text-purple-600">Dr. Ly Rathana</h1>
@@ -101,13 +112,13 @@
             </div>
         </nav>
 
-        <main id="dashboard" class="flex flex-col flex-1 min-w-0 p-8 gap-8">
-            <div class="w-full flex justify-between items-center">
+        <main id="dashboard" class="flex flex-col flex-1 min-w-0 wrap-anywhere p-4 sm:p-6 xl:p-8 gap-8">
+            <div class="w-full flex flex-wrap gap-3 justify-between items-center">
                 <div class="flex flex-col">
                     <h1 class="text-2xl">Instructor Dashboard</h1>
                     <p class="text-gray-400">Manage your published courses, track student enrollments, and structure upcoming lessons.</p>
                 </div>
-                <button id="open-modal" class="h-12 flex gap-2 items-center bg-purple-500 px-8 rounded-sm text-white hover:bg-purple-600">
+                <button id="open-modal" class="min-h-12 py-2 w-full sm:w-auto shrink-0 justify-center flex gap-2 items-center bg-purple-500 px-4 sm:px-8 rounded-sm text-white hover:bg-purple-600">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                         width="20" height="20" viewBox="0 0 24 24" fill="none" 
                         stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -117,30 +128,30 @@
                 </button>
             </div>
 
-            <div class="flex justify-between items-center">
+            <div class="flex flex-wrap gap-2 justify-between items-center">
                 <h1 class="text-xl">Your Courses</h1>
                 <p id="course-count" class="text-sm text-gray-500">3 courses total</p>
             </div>
 
             <div class="card-block flex flex-col gap-y-3">
-                <div class="card flex gap-2 items-center justify-between border-1 border-gray-400 bg-white px-5 py-3 hover:shadow-md">
-                    <img src="/src/img-1.png" class="w-30 h-20 rounded-sm" alt="">
+                <div class="card flex flex-wrap max-md:flex-col max-md:items-stretch gap-2 items-center justify-between border-1 border-gray-400 bg-white px-5 py-3 hover:shadow-md">
+                    <img src="../../src/img-1.png" class="w-full h-40 md:w-30 md:h-20 object-cover rounded-sm" alt="">
 
-                    <div class="title-col flex flex-col flex-1 min-w-0 ml-3">
-                        <div class="flex gap-3 text-xs">
+                    <div class="title-col flex flex-col flex-1 min-w-0 wrap-anywhere md:ml-3">
+                        <div class="flex flex-wrap gap-3 text-xs">
                             <span class="bg-teal-200 px-2 rounded-lg">Published</span>
                             <span class="text-gray-500">Dec 12, 2026</span>
                         </div>
-                        <h1 class="truncate">Python for Machine Learning</h1>
+                        <h1 class="font-medium">Python for Machine Learning</h1>
                     </div>
                     
-                    <div class="flex gap-5">
-                        <div class="flex flex-col w-24">
+                    <div class="flex flex-wrap md:max-xl:basis-full gap-3 xl:gap-5">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Enrollments</span>
                             <h1 class="text-lg">240</h1>
                         </div>
 
-                        <div class="flex flex-col w-24">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Avg. Rating</span>
                             <div class="flex text-lg text-amber-700 gap-1">
                                 <h1>4.9</h1>
@@ -153,7 +164,7 @@
                             </div>
                         </div>
 
-                        <div class="flex flex-col w-24">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Total Revenue</span>
                             <h1 class="text-lg text-teal-700">$1840</h1>
                         </div>
@@ -161,24 +172,24 @@
 
                     <button class="border-1 py-1 px-3 rounded-sm hover:bg-gray-100">Edit / Manage Cirriculum</button>
                 </div>
-                <div class="card flex gap-2 items-center justify-between border-1 border-gray-400 bg-white px-5 py-3 hover:shadow-md">
-                    <img src="/src/img-5.png" class="w-30 h-20 rounded-sm" alt="">
+                <div class="card flex flex-wrap max-md:flex-col max-md:items-stretch gap-2 items-center justify-between border-1 border-gray-400 bg-white px-5 py-3 hover:shadow-md">
+                    <img src="../../src/img-5.png" class="w-full h-40 md:w-30 md:h-20 object-cover rounded-sm" alt="">
 
-                    <div class="title-col flex flex-col flex-1 min-w-0 ml-3">
-                        <div class="flex gap-3 text-xs">
+                    <div class="title-col flex flex-col flex-1 min-w-0 wrap-anywhere md:ml-3">
+                        <div class="flex flex-wrap gap-3 text-xs">
                             <span class="bg-teal-200 px-2 rounded-lg">Published</span>
                             <span class="text-gray-500">Dec 12, 2026</span>
                         </div>
-                        <h1 class="truncate">UI Design Systems: Figma to Production</h1>
+                        <h1 class="font-medium">UI Design Systems: Figma to Production</h1>
                     </div>
                     
-                    <div class="flex gap-5">
-                        <div class="flex flex-col w-24">
+                    <div class="flex flex-wrap md:max-xl:basis-full gap-3 xl:gap-5">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Enrollments</span>
                             <h1 class="text-lg">240</h1>
                         </div>
 
-                        <div class="flex flex-col w-24">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Avg. Rating</span>
                             <div class="flex text-lg text-amber-700 gap-1">
                                 <h1>4.9</h1>
@@ -191,7 +202,7 @@
                             </div>
                         </div>
 
-                        <div class="flex flex-col w-24">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Total Revenue</span>
                             <h1 class="text-lg text-teal-700">$1840</h1>
                         </div>
@@ -199,31 +210,31 @@
 
                     <button class="border-1 py-1 px-3 rounded-sm hover:bg-gray-100">Edit / Manage Cirriculum</button>
                 </div>
-                <div class="card flex gap-2 items-center justify-between border-1 border-gray-400 bg-white px-5 py-3 hover:shadow-md">
-                    <img src="/src/img-3.png" class="w-30 h-20 rounded-sm" alt="">
+                <div class="card flex flex-wrap max-md:flex-col max-md:items-stretch gap-2 items-center justify-between border-1 border-gray-400 bg-white px-5 py-3 hover:shadow-md">
+                    <img src="../../src/img-3.png" class="w-full h-40 md:w-30 md:h-20 object-cover rounded-sm" alt="">
 
-                    <div class="title-col flex flex-col flex-1 min-w-0 ml-3">
-                        <div class="flex gap-3 text-xs">
+                    <div class="title-col flex flex-col flex-1 min-w-0 wrap-anywhere md:ml-3">
+                        <div class="flex flex-wrap gap-3 text-xs">
                             <span class="bg-orange-200 px-2 rounded-lg">Draft</span>
                             <span class="text-gray-500">In cirriculum builder</span>
                         </div>
-                        <h1 class="truncate">Complete Typescript & Next.js Bootcamp</h1>
+                        <h1 class="font-medium">Complete Typescript & Next.js Bootcamp</h1>
                     </div>
                     
-                    <div class="flex gap-5">
-                        <div class="flex flex-col w-24">
+                    <div class="flex flex-wrap md:max-xl:basis-full gap-3 xl:gap-5">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Enrollments</span>
                             <h1 class="text-lg text-gray-500">0</h1>
                         </div>
 
-                        <div class="flex flex-col w-24">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Avg. Rating</span>
                             <div class="text-lg">
                                 <h1 class="text-gray-500">__</h1>
                             </div>
                         </div>
 
-                        <div class="flex flex-col w-24">
+                        <div class="flex flex-col flex-1 xl:flex-none xl:w-24">
                             <span class="text-gray-500 text-sm">Total Revenue</span>
                             <h1 class="text-lg text-gray-500">$0</h1>
                         </div>
@@ -233,8 +244,8 @@
                 </div>
             </div>
 
-            <div class="cirriculum-builder p-5 bg-white">
-                <div class="flex justify-between">
+            <div class="cirriculum-builder p-3 sm:p-5 bg-white">
+                <div class="flex flex-wrap gap-3 justify-between">
                     <div class="flex flex-col">
                         <h1>Quick Curriculum Builder Preview</h1>
                         <p>Vector Databases & RAG Pipelines in Practice — Reorder lectures or adjust pricing tiers</p>
@@ -248,10 +259,10 @@
                 
                 <hr class=" w-full my-5 text-gray-300">
                 
-                <div class="flex gap-5">
-                    <div class="w-[70%] flex flex-col gap-y-5">
-                        <div class="section-card flex flex-col bg-gray-100 border-1 border-gray-300 rounded-sm p-5">
-                            <div class="flex justify-between items-center">
+                <div class="flex flex-wrap md:max-xl:basis-full gap-3 xl:gap-5">
+                    <div class="min-w-0 w-full xl:flex-1 flex flex-col gap-y-5">
+                        <div class="section-card flex flex-col bg-gray-100 border-1 border-gray-300 rounded-sm p-3 sm:p-5">
+                            <div class="flex flex-wrap gap-2 justify-between items-center">
                                 <div class="flex">
                                     <svg xmlns="http://www.w3.org/2000/svg" 
                                         width="24" height="24" viewBox="0 0 24 24" fill="none" 
@@ -267,8 +278,8 @@
                                 <p>2 Lectures - 24m</p>
                             </div>
 
-                            <div class="flex justify-between items-center bg-white p-3 my-3 ml-3 border-1 border-gray-300 rounded-sm">
-                                <div class="flex gap-3">
+                            <div class="flex flex-wrap gap-2 justify-between items-center bg-white p-3 my-3 sm:ml-3 border-1 border-gray-300 rounded-sm">
+                                <div class="flex flex-wrap gap-3">
                                     <svg xmlns="http://www.w3.org/2000/svg" 
                                         width="24" height="24" viewBox="0 0 24 24" fill="currentColor" 
                                         stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -283,8 +294,8 @@
                                 <p>11:20</p>
                             </div>
                             
-                            <div class="flex justify-between items-center bg-white p-3 my-3 ml-3 border-1 border-gray-300 rounded-sm">
-                                <div class="flex gap-3">
+                            <div class="flex flex-wrap gap-2 justify-between items-center bg-white p-3 my-3 sm:ml-3 border-1 border-gray-300 rounded-sm">
+                                <div class="flex flex-wrap gap-3">
                                     <svg xmlns="http://www.w3.org/2000/svg" 
                                         width="24" height="24" viewBox="0 0 24 24" fill="currentColor" 
                                         stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -300,9 +311,9 @@
                             </div>
                         </div>
                         
-                        <div class="section-card flex flex-col bg-gray-100 border-1 border-gray-300 rounded-sm p-5">
-                            <div class="flex justify-between items-center">
-                                <div class="flex gap-3">
+                        <div class="section-card flex flex-col bg-gray-100 border-1 border-gray-300 rounded-sm p-3 sm:p-5">
+                            <div class="flex flex-wrap gap-2 justify-between items-center">
+                                <div class="flex flex-wrap gap-3">
                                     <svg xmlns="http://www.w3.org/2000/svg" 
                                         width="24" height="24" viewBox="0 0 24 24" fill="none" 
                                         stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -317,8 +328,8 @@
                                 <p>2 Lectures - 19m</p>
                             </div>
 
-                            <div class="flex justify-between items-center bg-white p-3 my-3 ml-3 border-1 border-gray-300 rounded-sm">
-                                <div class="flex gap-3">
+                            <div class="flex flex-wrap gap-2 justify-between items-center bg-white p-3 my-3 sm:ml-3 border-1 border-gray-300 rounded-sm">
+                                <div class="flex flex-wrap gap-3">
                                     <svg xmlns="http://www.w3.org/2000/svg" 
                                         width="24" height="24" viewBox="0 0 24 24" fill="none" 
                                         stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -333,8 +344,8 @@
                                 <p>11:20</p>
                             </div>
                             
-                            <div class="flex justify-between items-center bg-white p-3 my-3 ml-3 border-1 border-gray-300 rounded-sm">
-                                <div class="flex gap-3">
+                            <div class="flex flex-wrap gap-2 justify-between items-center bg-white p-3 my-3 sm:ml-3 border-1 border-gray-300 rounded-sm">
+                                <div class="flex flex-wrap gap-3">
                                     <svg xmlns="http://www.w3.org/2000/svg" 
                                         width="24" height="24" viewBox="0 0 24 24" fill="none" 
                                         stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -352,8 +363,8 @@
                         </div>
                     </div>
 
-                    <form id="pricing-form" class="w-[30%] h-[60%] bg-gray-100 flex flex-col gap-3 p-5">
-                        <div class="flex justify-between items-center">
+                    <form id="pricing-form" class="w-full xl:w-80 self-start bg-gray-100 flex flex-col gap-3 p-3 sm:p-5">
+                        <div class="flex flex-wrap gap-2 justify-between items-center">
                             <h1>Pricing Tier Settings</h1>
                             <svg xmlns="http://www.w3.org/2000/svg" 
                                 width="24" height="24" viewBox="0 0 24 24" fill="none" 
@@ -387,9 +398,9 @@
             </div>
         </main>
 
-        <main id="builder" class="flex flex-col flex-1 min-w-0 p-8 gap-5" hidden>
-            <div class="flex gap-4 items-center bg-white border-1 border-gray-300 rounded-sm p-5">
-                <input id="builder-title" type="text" aria-label="Course title" class="flex-1 text-lg border-1 border-gray-300 bg-gray-100 rounded-sm p-3">
+        <main id="builder" class="flex flex-col flex-1 min-w-0 wrap-anywhere p-4 sm:p-6 xl:p-8 gap-5" hidden>
+            <div class="flex flex-wrap gap-4 items-center bg-white border-1 border-gray-300 rounded-sm p-3 sm:p-5">
+                <input id="builder-title" type="text" aria-label="Course title" class="min-w-0 max-xl:basis-full xl:flex-1 text-lg border-1 border-gray-300 bg-gray-100 rounded-sm p-3">
                 <span id="status" class="bg-teal-200 text-sm px-3 rounded-xl">Draft</span>
                 <button type="button" id="preview" class="border-1 border-gray-300 rounded-sm px-5 py-3 hover:bg-gray-100 cursor-pointer">Preview as Student</button>
                 <button type="button" id="publish" class="bg-purple-500 text-white rounded-sm px-5 py-3 hover:bg-purple-600 cursor-pointer">Publish Course</button>
@@ -400,17 +411,17 @@
 
     </div>
 
-    <div id="modal" class="fixed inset-0 bg-black/40 flex justify-center items-center z-10" hidden>
-        <form id="course-form" class="flex flex-col gap-4 bg-white rounded-sm p-8 w-[35rem]">
-            <div class="flex justify-between items-center">
+    <div id="modal" class="fixed inset-0 p-3 bg-black/40 flex justify-center items-center z-10" hidden>
+        <form id="course-form" class="flex flex-col gap-4 bg-white rounded-sm p-4 sm:p-6 xl:p-8 w-full max-w-[35rem] max-h-[95dvh] overflow-y-auto">
+            <div class="flex flex-wrap gap-2 justify-between items-center">
                 <h1 class="text-xl">Create New Course Draft</h1>
                 <button type="button" class="close-modal text-2xl cursor-pointer" aria-label="Close">&times;</button>
             </div>
             <label class="flex flex-col gap-2">Course Title
                 <input id="title" type="text" placeholder="e.g., Distributed Systems with Go" class="border-1 border-gray-300 bg-gray-100 rounded-sm p-3" required>
             </label>
-            <div class="flex gap-4">
-                <label class="flex flex-col gap-2 flex-1">Category
+            <div class="flex flex-col sm:flex-row gap-4">
+                <label class="flex flex-col gap-2 min-w-0 flex-1">Category
                     <select id="category" class="border-1 border-gray-300 bg-gray-100 rounded-sm p-3">
                         <option>Development</option>
                         <option>Business</option>
@@ -418,30 +429,30 @@
                         <option>Marketing</option>
                     </select>
                 </label>
-                <label class="flex flex-col gap-2 flex-1">Price (USD)
+                <label class="flex flex-col gap-2 min-w-0 flex-1">Price (USD)
                     <input id="price" type="number" value="49.99" min="0" step="0.01" class="border-1 border-gray-300 bg-gray-100 rounded-sm p-3" required>
                 </label>
             </div>
             <label class="flex gap-2 items-center">
                 <input id="sandbox" type="checkbox" checked> Include interactive live sandbox labs
             </label>
-            <div class="flex justify-end gap-3">
+            <div class="flex flex-wrap justify-end gap-3">
                 <button type="button" class="close-modal border-1 border-gray-300 rounded-sm px-5 py-2 hover:bg-gray-100">Cancel</button>
                 <button type="submit" class="bg-purple-500 text-white rounded-sm px-5 py-2 hover:bg-purple-600">Create & Open Builder</button>
             </div>
         </form>
     </div>
 
-    <div id="toast" role="status" class="fixed right-8 bottom-8 flex gap-3 items-center bg-gray-900 text-white rounded-sm px-5 py-4 w-[30rem] z-20" hidden>
+    <div id="toast" role="status" class="fixed right-4 bottom-4 flex flex-wrap gap-3 items-center bg-gray-900 text-white rounded-sm px-5 py-4 w-[calc(100%-2rem)] max-w-[30rem] z-20" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check preview-icon "><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>
         <p id="toast-text" class="flex-1 truncate"></p>
         <button type="button" id="close-toast" class="text-2xl cursor-pointer" aria-label="Close">&times;</button>
     </div>
 
     <template id="section-template">
-        <div class="section-card flex flex-col bg-white border-1 border-gray-300 rounded-sm p-5">
-            <div class="flex justify-between items-center">
-                <div class="flex gap-3">
+        <div class="section-card flex flex-col bg-white border-1 border-gray-300 rounded-sm p-3 sm:p-5">
+            <div class="flex flex-wrap gap-2 justify-between items-center">
+                <div class="flex flex-wrap gap-3">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grip-vertical preview-icon "><circle cx="9" cy="12" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="19" r="1"/></svg>
                     <h1><span class="section-number"></span><span contenteditable="true">New Section</span></h1>
                 </div>
@@ -449,7 +460,7 @@
             </div>
             <hr class="w-full my-3 text-gray-300">
             <div class="items"></div>
-            <div class="flex gap-3">
+            <div class="flex flex-wrap gap-3">
                 <button type="button" class="add-video border-gray-300 hover:bg-gray-100 flex gap-2 items-center border-1 rounded-sm px-5 py-3 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video preview-icon "><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg> + Add Video Lecture</button>
                 <button type="button" class="add-sandbox bg-teal-700 text-white border-teal-700 flex gap-2 items-center border-1 rounded-sm px-5 py-3 cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-terminal preview-icon "><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2"/></svg> + Add Sandbox Exercise</button>
             </div>
@@ -457,8 +468,8 @@
     </template>
 
     <template id="video-template">
-        <div class="item flex justify-between items-center bg-gray-100 p-3 my-3 ml-3 border-1 border-gray-300 rounded-sm">
-            <div class="flex gap-3 items-center">
+        <div class="item flex flex-wrap gap-2 justify-between items-center bg-gray-100 p-3 my-3 sm:ml-3 border-1 border-gray-300 rounded-sm">
+            <div class="flex flex-wrap gap-3 items-center">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grip-vertical preview-icon "><circle cx="9" cy="12" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="19" r="1"/></svg>
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video preview-icon "><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
                 <div class="flex flex-col">
@@ -466,7 +477,7 @@
                     <p class="text-sm text-gray-500">Video Lecture</p>
                 </div>
             </div>
-            <div class="flex gap-3 items-center">
+            <div class="flex flex-wrap gap-3 items-center">
                 <span class="bg-teal-200 text-xs px-2 rounded-xl">HD Ready</span>
                 <button type="button" class="edit-item cursor-pointer" aria-label="Edit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil preview-icon text-gray-500"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg></button>
                 <button type="button" class="delete-item cursor-pointer" aria-label="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash-2 preview-icon text-gray-500"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button>
@@ -475,8 +486,8 @@
     </template>
 
     <template id="sandbox-template">
-        <div class="item flex justify-between items-center bg-gray-100 p-3 my-3 ml-3 border-1 border-gray-300 rounded-sm">
-            <div class="flex gap-3 items-center">
+        <div class="item flex flex-wrap gap-2 justify-between items-center bg-gray-100 p-3 my-3 sm:ml-3 border-1 border-gray-300 rounded-sm">
+            <div class="flex flex-wrap gap-3 items-center">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grip-vertical preview-icon "><circle cx="9" cy="12" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="19" r="1"/></svg>
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-terminal preview-icon "><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2"/></svg>
                 <div class="flex flex-col">
@@ -484,7 +495,7 @@
                     <p class="text-sm text-gray-500">Interactive Sandbox Exercise</p>
                 </div>
             </div>
-            <div class="flex gap-3 items-center">
+            <div class="flex flex-wrap gap-3 items-center">
                 <span class="bg-teal-200 text-xs px-2 rounded-xl">Sandbox Lab</span>
                 <button type="button" class="edit-item cursor-pointer" aria-label="Edit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil preview-icon text-gray-500"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg></button>
                 <button type="button" class="delete-item cursor-pointer" aria-label="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash-2 preview-icon text-gray-500"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button>
@@ -492,17 +503,6 @@
         </div>
     </template>
 
-    <script src="/asset/js/studio.js"></script>
+    <script src="../../asset/js/studio.js"></script>
 </body>
 </html>
-
-<a href="/pages/admin/console.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
-    <svg xmlns="http://www.w3.org/2000/svg" 
-        width="24" height="24" viewBox="0 0 24 24" fill="none" 
-        stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
-        class="lucide lucide-shield-lock preview-icon">
-        <path d="M20 9.807V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 3.88 2.107 6.254 5 7.796"/>
-        <path d="M19 17v-2a2 2 0 0 0-4 0v2"/><rect x="13" y="17" width="8" height="5" rx="1"/>
-    </svg>
-    <h1 class="text-gray-500 text-sm">Admin Console</h1>
-</a>

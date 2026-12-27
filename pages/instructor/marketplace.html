@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marketplace</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../../asset/css/tailwind.css">
     <style>
         body {
             background-color: rgba(95, 158, 160, 0.135);
@@ -21,48 +21,48 @@
     </style>
 </head>
 <body>
-    <nav class="sticky top-0 z-10 flex items-center gap-6 bg-white border-b border-gray-300 px-8 py-3">
+    <nav class="lg:sticky top-0 z-10 flex flex-wrap items-center gap-3 lg:gap-6 max-lg:[&>a:first-child]:mr-auto bg-white border-b border-gray-300 px-4 sm:px-8 py-3">
         <a href="studio.html" class="flex items-center gap-3 text-xl">
             <span class="bg-purple-500 text-white p-2 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide "><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>EduSphere
         </a>
-        <input type="search" placeholder="Search for anything" class="flex-1 bg-gray-100 border border-gray-300 rounded-full px-5 py-2">
-        <a href="studio.html" class="hover:text-purple-600">Teach on Platform</a>
+        <input type="search" placeholder="Search for anything" class="min-w-0 order-last basis-full lg:order-none lg:flex-1 bg-gray-100 border border-gray-300 rounded-full px-5 py-2">
+        <a href="studio.html" class="max-sm:order-1 max-sm:basis-full hover:text-purple-600">Teach on Platform</a>
         <div class="relative">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide rounded-sm hover:bg-gray-200"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5"/></svg>
             <span id="cart-count" class="absolute -top-2 -right-2 bg-purple-500 text-white text-xs rounded-full px-1.5">2</span>
         </div>
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide rounded-sm hover:bg-gray-200"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
-        <img src="/src/pf.png" alt="" class="w-10 h-10 rounded-full">
+        <img src="../../src/pf.png" alt="" class="w-10 h-10 rounded-full">
     </nav>
 
-    <div class="hero h-[60vh] flex w-[95vw] mx-auto my-8 bg-white border-1 border-gray-300 rounded-sm items-center">
-        <div class="hero-text w-[50%] flex-col px-8 py-10">
-            <div class="bg-teal-200 w-[45%] px-2 rounded-sm font-sm pl-3">New Cohort Enrollment Open</div>
+    <div class="hero flex flex-col md:flex-row md:items-stretch w-[calc(100%-2rem)] sm:w-[95%] mx-auto my-4 sm:my-8 overflow-hidden bg-white border-1 border-gray-300 rounded-sm items-center">
+        <div class="hero-text w-full md:w-1/2 flex flex-col justify-center p-5 lg:p-10">
+            <div class="bg-teal-200 w-fit px-2 rounded-sm font-sm pl-3">New Cohort Enrollment Open</div>
             <p class="text-2xl">Master practical skills for your next career leap</p>
             <p class="font-thin text-gray-500">Learn directly from senior engineers, product designers, and founders with hands-on projects and lifetime access.</p>
-            <div class="flex gap-3">
+            <div class="flex flex-wrap gap-3">
                 <button class="border-1 px-3 py-2 rounded-sm border-gray-500 bg-purple-600 text-white hover:bg-purple-700">
                     <a href="#courses">Explore Courses</a>
                 </button>
-                <a href="/pages/instructor/studio.html" class="border-1 px-3 py-2 rounded-sm border-gray-500 hover:bg-gray-200">
+                <a href="../../pages/instructor/studio.html" class="border-1 px-3 py-2 rounded-sm border-gray-500 hover:bg-gray-200">
                     Open Instructor Studio
                 </a>
             </div>
         </div>
-        <div class="hero-img w-[50%] h-full">
-            <img src="https://i.pinimg.com/736x/37/c6/5d/37c65d489e3b4e6da2e01c01b846c113.jpg" alt="" class="w-full h-full">
+        <div class="hero-img relative w-full aspect-video md:aspect-auto md:w-1/2 md:min-h-80 lg:min-h-96 [&>img]:absolute [&>img]:object-cover">
+            <img src="https://i.pinimg.com/736x/37/c6/5d/37c65d489e3b4e6da2e01c01b846c113.jpg" onerror="this.onerror=null; this.src='../../src/hero-img.png'" alt="" class="w-full h-full">
         </div>
     </div>
 
-    <div class="my-learning px-8">
-        <div class="flex justify-between">
+    <div class="my-learning px-4 sm:px-8">
+        <div class="flex flex-wrap gap-2 justify-between">
             <h1 class="text-xl">My Learning</h1>
             <span class="text-purple-700 hover:underline hover:cursor-pointer">View all active courses</span>
         </div>
-        <div class="flex my-3 gap-3">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 my-3 gap-3">
             <div class="border-1 p-3 bg-white border-gray-300 rounded-sm hover:scale-[1.01] hover:shadow-md">
                 <div class="flex gap-3">
-                    <img src="https://i.pinimg.com/736x/02/ca/4c/02ca4cac0402b1b6ce9c3fd29453c6b8.jpg" alt="" class="w-30 h-18 rounded-sm">
+                    <img src="https://i.pinimg.com/736x/02/ca/4c/02ca4cac0402b1b6ce9c3fd29453c6b8.jpg" onerror="this.onerror=null; this.src='../../src/img-2.png'" alt="" class="w-20 sm:w-30 h-18 object-cover rounded-sm">
                     <div class="flex-col">
                         <h2>Full-Stack TypeScript & React Architecture</h2>
                         <p class="text-sm text-gray-500">Lesson 18: Server Actions</p>
@@ -70,7 +70,7 @@
                 </div>
 
                 <div class="flex-col py-1 text-sm">
-                    <div class="flex justify-between px-3">
+                    <div class="flex flex-wrap gap-2 justify-between px-3">
                         <p>Course progress</p>
                         <p>68%</p>
                     </div>
@@ -85,7 +85,7 @@
             </div>
             <div class="border-1 p-3 bg-white border-gray-300 rounded-sm hover:scale-[1.01] hover:shadow-md">
                 <div class="flex gap-3">
-                    <img src="https://i.pinimg.com/1200x/66/74/e1/6674e11d3e00155f78bada886c4b2fe5.jpg" alt="" class="w-30 h-18 rounded-sm">
+                    <img src="https://i.pinimg.com/1200x/66/74/e1/6674e11d3e00155f78bada886c4b2fe5.jpg" onerror="this.onerror=null; this.src='../../src/img-3.png'" alt="" class="w-20 sm:w-30 h-18 object-cover rounded-sm">
                     <div class="flex-col">
                         <h2>Design Systems & Token Engineering</h2>
                         <p class="text-sm text-gray-500">Lesson 9: Component APIs</p>
@@ -93,7 +93,7 @@
                 </div>
 
                 <div class="flex-col py-1 text-sm">
-                    <div class="flex justify-between px-3">
+                    <div class="flex flex-wrap gap-2 justify-between px-3">
                         <p>Course progress</p>
                         <p>42%</p>
                     </div>
@@ -108,7 +108,7 @@
             </div>
             <div class="border-1 p-3 bg-white border-gray-300 rounded-sm hover:scale-[1.01] hover:shadow-md">
                 <div class="flex gap-3">
-                    <img src="https://i.pinimg.com/736x/0b/87/76/0b87760698a89386f7d39c5fde12fcb1.jpg" alt="" class="w-30 h-18 rounded-sm">
+                    <img src="https://i.pinimg.com/736x/0b/87/76/0b87760698a89386f7d39c5fde12fcb1.jpg" onerror="this.onerror=null; this.src='../../src/img-1.png'" alt="" class="w-20 sm:w-30 h-18 object-cover rounded-sm">
                     <div class="flex-col">
                         <h2>Applied Machine Learning with Python</h2>
                         <p class="text-sm text-gray-500">Lesson 24: Model Evaluation</p>
@@ -116,7 +116,7 @@
                 </div>
 
                 <div class="flex-col py-1 text-sm">
-                    <div class="flex justify-between px-3">
+                    <div class="flex flex-wrap gap-2 justify-between px-3">
                         <p>Course progress</p>
                         <p>90%</p>
                     </div>
@@ -132,11 +132,11 @@
         </div>
     </div>
 
-    <div class="px-8" id="courses">
+    <div class="scroll-mt-24 px-4 sm:px-8" id="courses">
         <h1 class="text-xl">A broad selection of courses</h1>
         <p class="text-gray-500 text-sm">Choose from curated, project-based courses updated monthly by industry practitioners.</p>
 
-        <div class="border-b border-gray-400 flex gap-8 pt-5" id="course-tabs">
+        <div class="border-b border-gray-400 grid grid-cols-2 sm:flex gap-3 sm:gap-8 pt-5" id="course-tabs">
                 <button class="tab-btn pb-3 border-b-2 cursor-pointer" data-category="development">Development</button>
                 <button class="tab-btn pb-3 border-b-2 cursor-pointer" data-category="business">Business</button>
                 <button class="tab-btn pb-3 border-b-2 cursor-pointer" data-category="design">Design</button>
@@ -146,18 +146,18 @@
         <div id="course-container"></div>
     </div>
 
-    <footer class="mx-8 mt-8 py-8 border-t border-gray-400 flex justify-between">
+    <footer class="mx-4 sm:mx-8 mt-8 flex-col md:flex-row py-8 border-t border-gray-400 flex flex-wrap gap-2 justify-between">
         <p class="text-sm text-gray-500">EduSphere Learning Marketplace · © 2026</p>
-        <div class="flex text-sm text-gray-500 gap-8">
+        <div class="flex flex-wrap text-sm text-gray-500 gap-3 sm:gap-8">
             <p class="hover:text-black hover:cursor-pointer">
-                <a href="/student/myLearning.html">My Learning</a>
+                <a href="../../student/myLearning.html">My Learning</a>
             </p>
             <p class="hover:text-black hover:cursor-pointer">
-                <a href="/pages/instructor/studio.html">Instructor Studio</a>
+                <a href="../../pages/instructor/studio.html">Instructor Studio</a>
             </p>
         </div>
     </footer>
 
-    <script src="/asset/js/main.js"></script>
+    <script src="../../asset/js/main.js"></script>
 </body>
 </html>

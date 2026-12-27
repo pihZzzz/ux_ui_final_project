@@ -25,9 +25,13 @@ tabs.forEach((tab) => {
         const html = await response.text();
         const doc = new DOMParser().parseFromString(html, 'text/html');
         const panel = doc.querySelector('.course-panel');
+        // Cards are inserted into marketplaces at different folder depths.
+        panel.querySelectorAll('img[src]').forEach(image => {
+            image.src = new URL(image.getAttribute('src'), response.url).href;
+        });
 
         panel.classList.remove('hidden');
-        panel.classList.add('flex');
+        panel.classList.add('grid');
         container.replaceChildren(panel);
     });
 });

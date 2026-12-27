@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payout</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../../asset/css/tailwind.css">
     <style>
         body {
             background-color: rgba(95, 158, 160, 0.135);
@@ -16,10 +16,11 @@
     </style>
 </head>
 <body>
-    <div class="wrapper flex">
-        <nav class="w-[16vw] h-[100vh] bg-white flex flex-col justify-between sticky top-0">
+    <div class="wrapper flex flex-col lg:flex-row">
+        <button type="button" aria-expanded="false" aria-controls="dashboard-nav" class="lg:hidden bg-white border-b border-gray-200 p-4 text-left font-semibold text-purple-700" onclick="this.setAttribute('aria-expanded', !document.getElementById('dashboard-nav').classList.toggle('hidden'))">☰ &nbsp; EduSphere menu</button>
+        <nav id="dashboard-nav" class="hidden lg:flex w-full lg:w-60 xl:w-[max(16vw,15rem)] shrink-0 lg:h-dvh lg:sticky lg:top-0 overflow-y-auto bg-white flex-col justify-between">
             <div class="flex flex-col">
-                <a href="/pages/instructor/marketplace.html" class="icon flex items-center cursor-pointer">
+                <a href="../../pages/instructor/marketplace.html" class="icon flex items-center cursor-pointer">
                     <div class="bg-purple-500 m-4 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" 
@@ -35,8 +36,8 @@
                     </div>
                 </a>
             
-                <div class="flex flex-col gap-y-3 my-3 items-center">
-                    <a href="/pages/instructor/studio.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-y-1 lg:gap-y-3 my-3 justify-items-center [&>hr]:col-span-full">
+                    <a href="../../pages/instructor/studio.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -46,7 +47,7 @@
                         </svg>
                         <h1>Courses</h1>
                     </a>
-                    <a href="/pages/instructor/communication.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                    <a href="../../pages/instructor/communication.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -56,7 +57,7 @@
                         </svg>
                         <h1>Comunication</h1>
                     </a>
-                    <a href="/pages/instructor/performance.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
+                    <a href="../../pages/instructor/performance.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" 
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -67,7 +68,7 @@
                         </svg>
                         <h1>Performance</h1>
                     </a>
-                    <a href="/pages/admin/payout.html" class="flex w-[80%] gap-3 items-center p-2 bg-purple-300 bg-gray-100 rounded-sm">
+                    <a href="../../pages/admin/payout.html" class="flex w-[92%] gap-3 items-center p-2 bg-purple-300 bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -80,7 +81,7 @@
                         
                     <hr class="border-1 w-[90%] border-gray-300">
             
-                    <a href="/pages/instructor/marketplace.html" class="flex w-[80%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">        
+                    <a href="../../pages/instructor/marketplace.html" class="flex w-[92%] gap-3 items-center p-2 focus:bg-purple-300 hover:bg-gray-100 rounded-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" 
                             width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
@@ -98,7 +99,7 @@
                 <hr class="border-1 w-[90%] m-auto border-gray-300">
                 <div class="icon flex items-center">
                     <div class="m-4 w-10 h-10">
-                        <img src="/src/pf.png" alt="" class="w-full h-full rounded-[50%]">
+                        <img src="../../src/pf.png" alt="" class="w-full h-full rounded-[50%]">
                     </div>
                     <div class="name">
                         <h1 class="text-md text-purple-600">Dr. Ly Rathana</h1>
@@ -108,13 +109,13 @@
             </div>
         </nav>
     
-        <main class="flex-1 min-w-0 flex flex-col gap-8 p-8">
-            <div class="w-full flex justify-between items-center">
+        <main class="flex-1 min-w-0 wrap-anywhere flex flex-col gap-8 p-4 sm:p-6 xl:p-8">
+            <div class="w-full flex flex-wrap gap-3 justify-between items-center">
                 <div class="flex flex-col">
                     <h1 class="text-2xl">Payouts & Earnings</h1>
                     <p class="text-gray-400">Track cleared marketplace revenue shares and upcoming scheduled payouts.</p>
                 </div>
-                <button class="h-12 flex gap-2 items-center bg-purple-500 px-8 rounded-sm text-white hover:bg-purple-600">
+                <button class="min-h-12 py-2 w-full sm:w-auto shrink-0 justify-center flex gap-2 items-center bg-purple-500 px-4 sm:px-8 rounded-sm text-white hover:bg-purple-600">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                         width="20" height="20" viewBox="0 0 24 24" fill="none" 
                         stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" 
@@ -124,9 +125,9 @@
                 </button>
             </div>
             
-            <div class="overflow-x-auto bg-white border border-gray-300 rounded-md">
-                <table class="w-full">
-                    <thead class="bg-gray-50 text-sm text-gray-600">
+            <div tabindex="0" class="overflow-x-auto bg-white border border-gray-300 rounded-md">
+                <table class="w-full max-md:block">
+                    <thead class="max-md:sr-only bg-gray-50 text-sm text-gray-600">
                         <tr>
                             <th class="px-6 py-4 font-thin text-left">Date</th>
                             <th class="px-6 py-4 font-thin text-left">Recipient</th>
@@ -135,34 +136,34 @@
                             <th class="px-6 py-4 font-thin text-right">Status</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr class="border-t border-gray-300 hover:bg-gray-50">
-                            <td class="px-6 py-5"><p class="text-gray-500">Dec 15, 2026</p></td>
-                            <td class="px-6 py-5"><p class="text-gray-900">Dr. Elena Rostova</p></td>
-                            <td class="px-6 py-5 text-right"><p class="text-gray-900 tabular-nums">$4,280</p></td>
-                            <td class="px-6 py-5 text-right"><p class="font-bold text-teal-800 tabular-nums">$2,996</p></td>
-                            <td class="px-6 py-5 text-right"><span class="inline-block rounded-full px-4 py-1 text-sm bg-teal-100 text-teal-900">Paid</span></td>
+                    <tbody class="max-md:block">
+                        <tr class="max-md:block max-md:p-4 border-t border-gray-300 hover:bg-gray-50">
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Date</span><p class="text-gray-500">Dec 15, 2026</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Recipient</span><p class="text-gray-900">Dr. Elena Rostova</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Gross Sales</span><p class="text-gray-900 tabular-nums">$4,280</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Net Payout (70%)</span><p class="font-bold text-teal-800 tabular-nums">$2,996</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Status</span><span class="inline-block rounded-full px-4 py-1 text-sm bg-teal-100 text-teal-900">Paid</span></td>
                         </tr>
-                        <tr class="border-t border-gray-300 hover:bg-gray-50">
-                            <td class="px-6 py-5"><p class="text-gray-500">Dec 15, 2026</p></td>
-                            <td class="px-6 py-5"><p class="text-gray-900">Jonathan Joester</p></td>
-                            <td class="px-6 py-5 text-right"><p class="text-gray-900 tabular-nums">$1,420</p></td>
-                            <td class="px-6 py-5 text-right"><p class="font-bold text-teal-800 tabular-nums">$2,994</p></td>
-                            <td class="px-6 py-5 text-right"><span class="inline-block rounded-full px-4 py-1 text-sm bg-teal-100 text-teal-900">Paid</span></td>
+                        <tr class="max-md:block max-md:p-4 border-t border-gray-300 hover:bg-gray-50">
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Date</span><p class="text-gray-500">Dec 15, 2026</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Recipient</span><p class="text-gray-900">Jonathan Joester</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Gross Sales</span><p class="text-gray-900 tabular-nums">$1,420</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Net Payout (70%)</span><p class="font-bold text-teal-800 tabular-nums">$2,994</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Status</span><span class="inline-block rounded-full px-4 py-1 text-sm bg-teal-100 text-teal-900">Paid</span></td>
                         </tr>
-                        <tr class="border-t border-gray-300 hover:bg-gray-50">
-                            <td class="px-6 py-5"><p class="text-gray-500">Jan 01, 2027</p></td>
-                            <td class="px-6 py-5"><p class="text-gray-900">Clara Chen</p></td>
-                            <td class="px-6 py-5 text-right"><p class="text-gray-900 tabular-nums">$4,120</p></td>
-                            <td class="px-6 py-5 text-right"><p class="font-bold text-teal-800 tabular-nums">$2,884</p></td>
-                            <td class="px-6 py-5 text-right"><span class="inline-block rounded-full px-4 py-1 text-sm bg-orange-100 text-orange-950">Scheduled</span></td>
+                        <tr class="max-md:block max-md:p-4 border-t border-gray-300 hover:bg-gray-50">
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Date</span><p class="text-gray-500">Jan 01, 2027</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Recipient</span><p class="text-gray-900">Clara Chen</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Gross Sales</span><p class="text-gray-900 tabular-nums">$4,120</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Net Payout (70%)</span><p class="font-bold text-teal-800 tabular-nums">$2,884</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Status</span><span class="inline-block rounded-full px-4 py-1 text-sm bg-orange-100 text-orange-950">Scheduled</span></td>
                         </tr>
-                        <tr class="border-t border-gray-300 hover:bg-gray-50">
-                            <td class="px-6 py-5"><p class="text-gray-500">Dec 15, 2026</p></td>
-                            <td class="px-6 py-5"><p class="text-gray-900">David Park</p></td>
-                            <td class="px-6 py-5 text-right"><p class="text-gray-900 tabular-nums">$5,580</p></td>
-                            <td class="px-6 py-5 text-right"><p class="font-bold text-teal-800 tabular-nums">$3,906</p></td>
-                            <td class="px-6 py-5 text-right"><span class="inline-block rounded-full px-4 py-1 text-sm bg-orange-100 text-orange-950">Scheduled</span></td>
+                        <tr class="max-md:block max-md:p-4 border-t border-gray-300 hover:bg-gray-50">
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Date</span><p class="text-gray-500">Dec 15, 2026</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Recipient</span><p class="text-gray-900">David Park</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Gross Sales</span><p class="text-gray-900 tabular-nums">$5,580</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Net Payout (70%)</span><p class="font-bold text-teal-800 tabular-nums">$3,906</p></td>
+                            <td class="max-md:flex max-md:justify-between max-md:items-baseline max-md:gap-4 max-md:py-1 max-md:text-right md:px-6 md:py-5 text-right"><span aria-hidden="true" class="md:hidden shrink-0 text-left text-sm text-gray-500">Status</span><span class="inline-block rounded-full px-4 py-1 text-sm bg-orange-100 text-orange-950">Scheduled</span></td>
                         </tr>
                     </tbody>
                 </table>
